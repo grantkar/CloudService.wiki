@@ -25,6 +25,10 @@ Welcome to the CloudService wiki!
 
 ![](https://github.com/grantkar/CloudService/blob/master/regScreen.png)
 
+  В этой панели присутствуют 3 поля: 
+                                     1. Поле для ввода Логина
+                                     2. Поле для ввода пароля
+                                     3. Поле для повторного ввода пароля
 
 
 
